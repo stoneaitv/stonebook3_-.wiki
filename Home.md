@@ -8,6 +8,9 @@ Welcome to the stonebook3_- wiki!
 
 <img width="963" height="1337" alt="image" src="https://github.com/user-attachments/assets/b9ade94c-aab2-42e0-82cd-55428cadb2cb" />
 ***
+<img width="2087" height="1119" alt="image" src="https://github.com/user-attachments/assets/195b08ca-6439-43a7-bd04-1a3659886e62" />
+
+***
 
 <div style="max-width:760px; margin:20px auto; padding:28px; background:#1e1e1e; color:#f5f5f5; font-family:'Pretendard','Malgun Gothic',sans-serif; line-height:1.8; border-radius:16px; box-shadow:0 8px 24px rgba(0,0,0,0.35);">
 

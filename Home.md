@@ -1,8 +1,14 @@
 Welcome to the stonebook3_- wiki!
 
+***
 
+<img width="996" height="1385" alt="image" src="https://github.com/user-attachments/assets/8d3a1dba-72fe-4909-b1f3-619039eb3b58" />
 
 ***
+
+<img width="963" height="1337" alt="image" src="https://github.com/user-attachments/assets/b9ade94c-aab2-42e0-82cd-55428cadb2cb" />
+***
+
 <div style="max-width:760px; margin:20px auto; padding:28px; background:#1e1e1e; color:#f5f5f5; font-family:'Pretendard','Malgun Gothic',sans-serif; line-height:1.8; border-radius:16px; box-shadow:0 8px 24px rgba(0,0,0,0.35);">
 
   <!-- 제목 -->
@@ -62,11 +68,59 @@ Welcome to the stonebook3_- wiki!
   </div>
 
 </div>
-***
 
-<img width="996" height="1385" alt="image" src="https://github.com/user-attachments/assets/8d3a1dba-72fe-4909-b1f3-619039eb3b58" />
+<div style="max-width:760px; margin:20px auto; padding:28px; background:#1e1e1e; color:#f5f5f5; font-family:'Pretendard','Malgun Gothic',sans-serif; line-height:1.8; border-radius:16px; box-shadow:0 8px 24px rgba(0,0,0,0.35);">
 
+  <!-- 제목 -->
+  <h2 style="font-size:36px; font-weight:800; margin:0 0 28px 0; display:flex; align-items:center; gap:14px;">
+    <span style="display:inline-flex; align-items:center; justify-content:center; width:42px; height:42px; background:#5aa9ff; color:#ffffff; border-radius:10px; font-size:24px; font-weight:700;">2</span>
+    핵심 인사이트 (진짜 중요한 포인트)
+  </h2>
 
-***
+  <!-- 1 -->
+  <div style="margin-bottom:30px;">
+    <p style="font-size:24px; font-weight:800; margin:0 0 12px 0;">
+      🔥 1. 인간은 이성보다 감정이 먼저다
+    </p>
+    <ul style="margin:0 0 14px 30px; padding:0; font-size:19px;">
+      <li>대부분의 선택은 감정에서 시작됨</li>
+      <li>나중에 “이성으로 합리화”하는 것</li>
+    </ul>
+    <p style="margin:0; font-size:20px; font-weight:600;">
+      👉 그래서 자기 이해가 가장 중요
+    </p>
+  </div>
 
-<img width="963" height="1337" alt="image" src="https://github.com/user-attachments/assets/b9ade94c-aab2-42e0-82cd-55428cadb2cb" />
+  <hr style="border:none; border-top:1px solid #444; margin:26px 0;">
+
+  <!-- 2 -->
+  <div style="margin:30px 0;">
+    <p style="font-size:24px; font-weight:800; margin:0 0 12px 0;">
+      🔥 2. 억누른 감정은 반드시 폭발한다
+    </p>
+    <ul style="margin:0 0 14px 30px; padding:0; font-size:19px;">
+      <li>메데이아 → 사랑 → 집착 → 파괴</li>
+      <li>헤라 → 질투 → 복수</li>
+    </ul>
+    <p style="margin:0; font-size:20px;">👉 감정은 참는 게 아니라</p>
+    <p style="margin:4px 0 0 0; font-size:20px; font-weight:700;">👉 “인식하고 다루는 것”이 중요</p>
+  </div>
+
+  <hr style="border:none; border-top:1px solid #444; margin:26px 0;">
+
+  <!-- 3 -->
+  <div style="margin-top:30px;">
+    <p style="font-size:24px; font-weight:800; margin:0 0 12px 0;">
+      🔥 3. 인간의 고통은 대부분 ‘내면 충돌’
+    </p>
+    <ul style="margin:0 0 14px 30px; padding:0; font-size:19px;">
+      <li>해야 하는 나 vs 하고 싶은 나</li>
+      <li>도덕 vs 욕망</li>
+    </ul>
+    <p style="margin:0; font-size:20px; font-weight:600;">
+      👉 이것이 바로 심리적 갈등의 본질
+    </p>
+  </div>
+
+</div>
+
